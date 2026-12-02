@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.17.0",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "door-roster",
+    "libraryId": "956ad1f9-457e-4e2e-be8d-ec9afcb83f61",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "door_roster",
+    "solutionShortDescription": "door_roster description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "door-roster-client-side-solution",
+    "id": "956ad1f9-457e-4e2e-be8d-ec9afcb83f61",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "door_roster description"
+      },
+      "longDescription": {
+        "default": "door_roster description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "door-roster Feature",
+        "description": "The feature that activates elements of the door-roster solution.",
+        "id": "ec1f10c0-fefa-4c97-8311-26bcc3dab34f",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/door-roster.sppkg"
+  }
+}
